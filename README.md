@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍃 ResuMint - AI Resume Analyzer
 
-## Getting Started
+A modern, Gen-Z friendly AI-powered resume analyzer that runs entirely in your browser. Upload your resume, paste a job description, and get instant ATS scoring with actionable improvement suggestions.
 
-First, run the development server:
+![ResuMint](https://img.shields.io/badge/ResuMint-AI%20Resume%20Analyzer-10B981?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+## ✨ Features
+
+- **🔒 100% Private** - All processing happens in your browser. No data is ever sent to external servers
+- **🧠 AI-Powered Analysis** - Uses TensorFlow.js with Universal Sentence Encoder for semantic matching
+- **📊 ATS Score** - Get a comprehensive 0-100 score with detailed breakdown
+- **🎯 Skill Matching** - Identifies matched and missing skills from job descriptions
+- **🔑 Keyword Analysis** - Finds important keywords present and missing in your resume
+- **💡 Smart Suggestions** - Actionable tips to improve your resume
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 16 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **ML**: TensorFlow.js + Universal Sentence Encoder
+- **PDF Parsing**: PDF.js
+- **State Management**: Zustand
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/yourusername/resumint.git
+cd resumint
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📊 How Scoring Works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Metric              | Weight | Description                         |
+| ------------------- | ------ | ----------------------------------- |
+| Semantic Similarity | 35%    | AI-powered meaning comparison       |
+| Skill Match Rate    | 30%    | Percentage of required skills found |
+| Keyword Density     | 15%    | Important keywords presence         |
+| Readability Score   | 10%    | Text clarity and structure          |
+| Format Quality      | 10%    | Resume formatting assessment        |
 
-## Learn More
+## 🏗️ Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/           # Next.js App Router pages
+├── components/    # Reusable UI components
+├── lib/           # Core ML logic (embeddings, scoring)
+├── store/         # Zustand state management
+└── utils/         # Utility functions (PDF parsing, text processing)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🌐 Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Deploy to Vercel
 
-## Deploy on Vercel
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/resumint)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+No environment variables required - everything runs client-side!
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+
+MIT License - feel free to use for personal or commercial purposes.
+
+---
+
+Made with 💚 by developers, for job seekers.
